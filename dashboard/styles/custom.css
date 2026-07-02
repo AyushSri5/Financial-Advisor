@@ -1,0 +1,143 @@
+/* Premium Dark Theme for FinAdvisor AI */
+:root {
+    --primary-bg: #0E1117;
+    --secondary-bg: #1A1F2E;
+    --card-bg: #262B3D;
+    --accent-blue: #00D4FF;
+    --accent-green: #00E676;
+    --accent-amber: #FFB74D;
+    --accent-red: #FF5252;
+    --text-primary: #FFFFFF;
+    --text-secondary: #B0BEC5;
+    --border-color: #37474F;
+}
+
+/* Global Styles */
+.stApp {
+    background-color: var(--primary-bg);
+    color: var(--text-primary);
+    font-family: 'Inter', sans-serif;
+}
+
+/* Headers */
+h1, h2, h3 {
+    color: var(--text-primary) !important;
+    font-weight: 600 !important;
+}
+
+h1 {
+    background: -webkit-linear-gradient(45deg, var(--accent-blue), #8A2BE2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background-color: var(--secondary-bg);
+    border-right: 1px solid var(--border-color);
+}
+
+[data-testid="stSidebar"] h1 {
+    -webkit-text-fill-color: var(--accent-blue);
+    background: none;
+    text-shadow: none;
+}
+
+/* Cards & Containers */
+div.css-1r6slb0.e1tzin5v2, div.css-12oz5g7 {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+div.css-1r6slb0.e1tzin5v2:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 212, 255, 0.1);
+}
+
+/* Metrics */
+[data-testid="stMetricValue"] {
+    font-size: 2rem !important;
+    font-weight: 700 !important;
+    color: var(--text-primary) !important;
+}
+
+[data-testid="stMetricDelta"] svg {
+    display: none; /* Hide default arrow */
+}
+
+/* Inputs */
+.stTextInput>div>div>input, .stNumberInput>div>div>input, .stSelectbox>div>div>div {
+    background-color: var(--primary-bg) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--border-color) !important;
+}
+
+.stTextArea>div>div>textarea {
+    background-color: var(--primary-bg) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--border-color) !important;
+}
+
+/* Buttons */
+.stButton>button {
+    background: linear-gradient(45deg, var(--accent-blue), #1976D2) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 0.5rem 1rem !important;
+    font-weight: 600 !important;
+    transition: all 0.3s ease !important;
+}
+
+.stButton>button:hover {
+    box-shadow: 0 0 15px rgba(0, 212, 255, 0.4) !important;
+    transform: scale(1.02) !important;
+}
+
+/* Chat */
+[data-testid="stChatMessage"] {
+    background-color: var(--secondary-bg);
+    border-radius: 12px;
+    padding: 1rem;
+    border: 1px solid var(--border-color);
+}
+
+[data-testid="stChatMessage"][data-baseweb="chat-message-user"] {
+    background-color: var(--card-bg);
+    border: 1px solid var(--accent-blue);
+}
+
+/* Expanders */
+.streamlit-expanderHeader {
+    background-color: var(--card-bg) !important;
+    color: var(--accent-blue) !important;
+    border-radius: 8px !important;
+}
+
+.streamlit-expanderContent {
+    background-color: var(--primary-bg) !important;
+    border: 1px solid var(--border-color) !important;
+    border-top: none !important;
+}
+
+/* Badges */
+.badge {
+    display: inline-block;
+    padding: 0.25em 0.6em;
+    font-size: 0.75em;
+    font-weight: 700;
+    line-height: 1;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: baseline;
+    border-radius: 0.25rem;
+}
+.badge-info { background-color: rgba(0, 212, 255, 0.2); color: var(--accent-blue); border: 1px solid var(--accent-blue); }
+.badge-warning { background-color: rgba(255, 183, 77, 0.2); color: var(--accent-amber); border: 1px solid var(--accent-amber); }
+.badge-success { background-color: rgba(0, 230, 118, 0.2); color: var(--accent-green); border: 1px solid var(--accent-green); }
+.badge-danger { background-color: rgba(255, 82, 82, 0.2); color: var(--accent-red); border: 1px solid var(--accent-red); }

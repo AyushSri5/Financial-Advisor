@@ -1,0 +1,27 @@
+[project]
+name = "financial-advisory-system"
+version = "0.1.0"
+description = "Sophisticated financial advisory system using LangGraph multi-agent architecture"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langgraph>=0.4.0",
+    "langchain>=0.3.0",
+    "langchain-openai>=0.3.0",
+    "langchain-chroma>=0.2.0",
+    "langchain-community>=0.3.0",
+    "chromadb>=0.6.0",
+    "streamlit>=1.45.0",
+    "plotly>=6.0.0",
+    "python-dotenv>=1.0.0",
+    "pydantic>=2.0.0",
+    "yfinance>=0.2.40",
+    "numpy>=1.26.0",
+    "pandas>=2.2.0",
+]
+
+[project.scripts]
+advisory = "main:main"
+
+[tool.pyright]
+extraPaths = ["."]
